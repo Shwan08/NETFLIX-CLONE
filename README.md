@@ -34,7 +34,7 @@ NETFLIX-CLONE/
 1. Clone this repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+gh repo clone Shwan08/NETFLIX-CLONE
 ```
 
 2. Open the project folder.
@@ -48,4 +48,3 @@ Completed – Personal Frontend Development Project.
 
 **Kunal Singh**
 
-[GitHub](https://github.com/YOUR_USERNAME) | [LinkedIn](https://linkedin.com/in/kunalsingh08)
